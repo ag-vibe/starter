@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-DAs1UGHr.js";var t=e();function n(){return(0,t.jsx)(`main`,{className:`min-h-screen bg-[var(--background)]`,"aria-label":`Starter home`,children:(0,t.jsx)(`span`,{className:`sr-only`,children:`Starter home`})})}export{n as component};

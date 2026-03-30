@@ -1,0 +1,36 @@
+name: Starter CI
+
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/starter-ci.yml"
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/starter-ci.yml"
+  workflow_dispatch:
+
+jobs:
+  starter:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: starter
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Vite+
+        uses: voidzero-dev/setup-vp@v1
+        with:
+          cache: true
+
+      - name: Install dependencies
+        run: vp install
+
+      - name: Check
+        run: vp check
+
+      - name: Build
+        run: vp build
