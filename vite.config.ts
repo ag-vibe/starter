@@ -4,7 +4,13 @@ import viteReact from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 import { nitro } from "nitro/vite";
 
-const generatedIgnorePatterns = [".agents/**", "src/api-gen/**", "src/routeTree.gen.ts"];
+const generatedIgnorePatterns = [
+  ".agents/**",
+  ".output/**",
+  ".tanstack/**",
+  "src/api-gen/**",
+  "src/routeTree.gen.ts",
+];
 
 export default defineConfig({
   staged: {
